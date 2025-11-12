@@ -90,6 +90,13 @@ public class TanksWaypointsFollow : MonoBehaviour {
         currentWP = 0;
     }
 
+    // Ir al ovni (waypoint 9)
+    public void GotoUfo()
+    {
+        graph.AStar(currentNode, waypoints[8]);
+        currentWP = 0;
+    }
+
     // =============================================================================
     // BUCLE DE MOVEMENTO (LateUpdate)
     // =============================================================================
